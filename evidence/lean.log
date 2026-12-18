@@ -1,0 +1,278 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+Checking lean/Numerator.lean
+'MatchRank.test_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.test_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.test_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.test_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.test_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.test_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.unique_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.bit_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.finite_cones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.suppress' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/WeightGrid.lean
+'MatchRank.Grade.mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Grade.fiber_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Grade.plus_back' depends on axioms: [propext, Quot.sound]
+'MatchRank.Grade.series_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Grade.from_cones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Grade.series_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Grade.series_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Grade.series_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Grade.series_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Grade.determine' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Leading.lean
+'MatchRank.leading_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.pivot_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/TopProduct.lean
+'MatchRank.coeff_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.factor_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.mono_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.mono_leads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Leads.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/ColumnCount.lean
+'MatchRank.cut_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.column_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Sheets.lean
+'MatchRank.Grade.Homog.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Grade.hmono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Sheet.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Sheet.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Sheet.dim_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Sheet.dim_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Sheet.upward' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/IdealPairs.lean
+'MatchRank.Piece.plus_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Piece.colon_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Piece.plus_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Piece.colon_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Piece.Kills.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Piece.Kills.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/PairStep.lean
+'MatchRank.dim_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.dim_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Piece.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/JointDegrees.lean
+'MatchRank.Grade.joint_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Sheet.joint_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Piece.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Moments.lean
+'MatchRank.moment_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.moment_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Vanish.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Vanish.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Vanish.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Grade.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Obstruction.lean
+'MatchRank.Obstruction.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Obstruction.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Specialize.lean
+'MatchRank.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.from_leaders' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/MatrixDegrees.lean
+'MatchRank.block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.rows_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.cols_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.graph_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.rows_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.cols_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.erase_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/MatchingOrder.lean
+'MatchRank.priority_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.priority_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.priority_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Matching.leads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Matching.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/RootCover.lean
+'MatchRank.mu_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.root_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.root_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.root_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.weighted_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.rows_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Matching.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/TensorCuts.lean
+'MatchRank.mem_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.rest_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.card_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.mark_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.pick_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.pick_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.pick_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.encoded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.encode_get' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.encode_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Cut.form_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Cut.form_get' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Full.forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Full.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Chords.lean
+'MatchRank.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.two_chords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.swap_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.restore_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/SwapCount.lean
+'MatchRank.mem_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.sum_restores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.swaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.total_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.balanced_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Balanced.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/SharpCover.lean
+'MatchRank.split_arith' depends on axioms: [propext, Quot.sound]
+'MatchRank.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.cover_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Tight.lean
+'MatchRank.balanced_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Full.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Balanced.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Tight.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/PairEdges.lean
+'MatchRank.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.together' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Tight.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Tight.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Hub.lean
+'MatchRank.pair_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Tight.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Tight.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Tight.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Tight.hub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/StarForm.lean
+'MatchRank.others_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Cut.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.star_of_hub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Full.star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Full.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Restriction.lean
+'MatchRank.extend_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.extend_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.extend_bij' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Full.minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.StarForm.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.StarForm.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Eliminate.lean
+'MatchRank.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.scaled_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.scaled_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.scaled_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/CentralRow.lean
+'MatchRank.line_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Full.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Full.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.StarForm.at_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.StarForm.lin_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.StarForm.replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/SwapEquation.lean
+'MatchRank.switched_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.switched_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.switched_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.two_updates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.two_summands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.StarForm.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/RowExpansion.lean
+'MatchRank.length_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Full.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.permanent_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.permanent_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.send_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Permanent.lean
+'MatchRank.Full.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.StarForm.char_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.permanent_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Proportions.lean
+'MatchRank.Full.ne' depends on axioms: [propext, Quot.sound]
+'MatchRank.StarForm.proportions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.StarForm.raw_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.StarForm.scaled_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.StarForm.field_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Signs.lean
+'MatchRank.sgn_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.sgn_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.det_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.det_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.ScaledDet.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.fixed_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Normalize.lean
+'MatchRank.leaves_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.leaves_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.same_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.prod_hub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Full.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Cofactor.lean
+'MatchRank.det_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/PairedColumns.lean
+'MatchRank.leave_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Pairing.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Pairing.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Pairing.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/ScaledUpper.lean
+'MatchRank.StarForm.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.det_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Cut.scale_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.HasLength.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.ScaledDet.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Classification.lean
+'MatchRank.Exact.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Full.saving_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.determinant_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.perm_eq_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.permanent_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Tables.lean
+'MatchRank.Reads.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Reads.rightFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.length_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchRank.Exact.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Explicit.lean
+'MatchRank.scaled_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'matching_partition_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'permanent_partition_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked 38 modules and 199 axiom reports.

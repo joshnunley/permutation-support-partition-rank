@@ -1,0 +1,6 @@
+n=4, p=2, checked 256 entries and the disjoint swaps
+n=4, p=3, checked 256 entries and the disjoint swaps
+n=4, p=5, checked 256 entries and the disjoint swaps
+n=6, p=2, checked 46656 entries and the disjoint swaps
+n=6, p=3, checked 46656 entries and the disjoint swaps
+n=6, p=5, checked 46656 entries and the disjoint swaps

@@ -1,0 +1,55 @@
+{
+  "title": "Partition rank on permutation support over arbitrary fields",
+  "author": "Joshua Nunley",
+  "version": "0.1.0",
+  "date": "2026-12-18",
+  "field": "Algebraic complexity / Tensor methods",
+  "short_title": "Partition rank on permutation support",
+  "summary": "Exact partition rank of the permanent and all tensors with full permutation support over arbitrary fields. Includes a preprint and Lean 4 proofs.",
+  "keywords": [
+    "partition-rank",
+    "permanent",
+    "determinant",
+    "algebraic-complexity",
+    "tensor-rank",
+    "finite-fields",
+    "lean4",
+    "mathlib"
+  ],
+  "problem": "For each order n ≥ 2, determine the minimum number of products on complementary nonempty sets of rows, allowing a different bipartition for every product.",
+  "scope": "The coefficients are nonzero precisely on permutations. The measure is ordinary partition rank. All scalings lie in the given field.",
+  "results": {
+    "matching": {
+      "exceptional_case": "n is even, n ≥ 4, and f(sigma) = sign(sigma) times the product of w(i,sigma(i)) over rows i, for a matrix w of nonzero entries",
+      "exceptional_rank": "n-1",
+      "otherwise": "n",
+      "lean": "matching_partition_rank"
+    },
+    "permanent": {
+      "exceptional_case": "n is even, n ≥ 4, and char(K) = 2",
+      "exceptional_rank": "n-1",
+      "otherwise": "n",
+      "lean": "permanent_partition_rank"
+    },
+    "rigidity": {
+      "statement": "After choosing a side of each split, the n-1 terms of every short decomposition use exactly the pairs containing one common row.",
+      "lean": "MatchRank.Tight.hub",
+      "inputs": [
+        "MatchRank.Full.tight",
+        "MatchRank.Full.short"
+      ]
+    }
+  },
+  "verification": {
+    "lean": "4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "entry": "lean/Explicit.lean",
+    "command": "bash scripts/verify.sh",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "status": "Research preprint. Substantial AI assistance. No claim of priority."
+}
